@@ -6,10 +6,6 @@ I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statem
 * **Live App:** [Insert your live deployed link here] *(Opens directly in incognito with no sign-up)*
 * **Demo Video:** [Insert your 2–3 minute Unlisted YouTube or Google Drive link here]
 
-## Screenshots
-* **Dashboard (Desktop):** ![Dashboard Screenshot](./screenshots/dashboard.png)
-* **Mobile View:** ![Mobile Screenshot](./screenshots/mobile.png)
-
 ## Features I Built
 * **F1 — Add a Study Session:** A validated form to log new sessions while rejecting blank fields, negative numbers, or impossible dates. Each log records:
   * **Date:** The date of the study session
@@ -29,7 +25,6 @@ I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statem
   * Weekly target gap reminders (e.g., *"You're 7 hours short of this week's target."*)
 
 ## Bonus Features
-*(Delete any line below that you did not build)*
 * Exam countdown
 * Focus timer
 * Study streak / revision reminders
@@ -49,6 +44,4 @@ I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statem
 * **App Builder / AI Tools:** [Bolt.new, Gemini, ChatGPT]
 
 ## Running Locally
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
+   https://cloudcoffee-42.github.io/StudySprint-Planner/
