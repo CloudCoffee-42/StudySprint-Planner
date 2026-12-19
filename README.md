@@ -3,7 +3,7 @@
 I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statement. It is a simple, browser-based personal study tracker designed to help students see where their study time goes, spot weaker or neglected subjects, and stay on track with a weekly study-hours goal. Everything runs directly in the browser with no login or backend server required.
 
 ## Live Demo & Video
-* **Live App:** [Insert your live deployed link here] *(Opens directly in incognito with no sign-up)*
+* **Live App:** https://cloudcoffee-42.github.io/StudySprint-Planner/ 
 * **Demo Video:** [Insert your 2–3 minute Unlisted YouTube or Google Drive link here]
 
 ## Features I Built
