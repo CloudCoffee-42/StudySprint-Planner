@@ -46,7 +46,7 @@ I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statem
 * **Styling:** Tailwind CSS, PostCSS
 * **Code Quality:** ESLint
 * **Storage:** Browser `localStorage`
-* **App Builder / AI Tools:** [List the exact tools you used, e.g., Bolt.new, Gemini]
+* **App Builder / AI Tools:** [Bolt.new, Gemini, ChatGPT]
 
 ## Running Locally
 1. Clone this repository:
