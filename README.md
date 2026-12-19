@@ -4,7 +4,7 @@ I built **StudySprint** for the **IAIB 2026 (BUILD - Education)** problem statem
 
 ## Live Demo & Video
 * **Live App:** https://cloudcoffee-42.github.io/StudySprint-Planner/ 
-* **Demo Video:** [Insert your 2–3 minute Unlisted YouTube or Google Drive link here]
+* **Demo Video:** https://drive.google.com/file/d/1XdEK62DtVM_E7_w_1LfLuz4x_AUKfo-p/view?usp=drive_link
 
 ## Features I Built
 * **F1 — Add a Study Session:** A validated form to log new sessions while rejecting blank fields, negative numbers, or impossible dates. Each log records:
